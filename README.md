@@ -100,15 +100,14 @@ footer {
   <h2>PROBLEMS</h2>
 
   <div class="card">
-  <div class="card">
   <h3>
     <a href="https://docs.google.com/document/d/11Lq1VkreIcIXbeMycLwrwd2QMQxPEstwyKXYEWX475M/edit?usp=drivesdk" target="_blank">
       01. ヨーヨーの運動
     </a>
   </h3>
   <p>MECHANICS / 力学</p>
-  <p>解答、解説 Click to View </p>
-</div>
+  <p><a href="https://docs.google.com/document/d/16bNSic9jgA1D6e8AVBOISZvvhZpDJu71fu_dImGuEk8/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+    </div>
 
     <div class="card">
       <h3>
