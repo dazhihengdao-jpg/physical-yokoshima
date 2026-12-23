@@ -78,6 +78,11 @@ footer {
   color: #8993a0;
   font-size: 12px;
 }
+  .card p {
+  font-size: 14px;
+  color: #64748b;
+}
+
 </style>
 </head>
 
