@@ -121,11 +121,16 @@ footer {
     </div>
 
 
-  <div class="card">
-    <h3>03. 弦の振動と気柱の共鳴</h3>
-    <p>WAVES / 波動</p>
-    <p>Coming Soon...</p>
-  </div>
+     <div class="card">
+      <h3>
+        <a href="https://docs.google.com/document/d/13gsx3JBrc7FRWf9WY_Vhx_4Wfk6Jmj23AQly8xppcGs/edit?usp=drivesdk">
+          03. 弦の振動と気柱の共鳴
+        </a>
+      </h3>
+      <p>WAVES / 波動</p>
+      <p>Click to View →</p>
+    </div>
+
 
 </main>
 
