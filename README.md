@@ -94,7 +94,7 @@ footer {
   <h2>ABOUT</h2>
   <p>
     オリジナルの物理問題を制作・公開する
-    個人サイトです。
+    個人サイトです。作ったら貼っていきます。
   </p>
 
   <h2>PROBLEMS</h2>
@@ -107,7 +107,7 @@ footer {
     </a>
   </h3>
   <p>MECHANICS / 力学</p>
-  <p>Click to View →</p>
+  <p>解答、解説 Click to View →</p>
 </div>
 
     <div class="card">
@@ -117,7 +117,7 @@ footer {
         </a>
       </h3>
       <p>ELECTROMAGNETISM / 電磁気</p>
-      <p>Click to View →</p>
+      <p>解答、解説Click to View →</p>
     </div>
 
 
@@ -128,7 +128,7 @@ footer {
         </a>
       </h3>
       <p>WAVES / 波動</p>
-      <p>Click to View →</p>
+      <p>解答、解説Click to View →</p>
     </div>
 
         <div class="card">
@@ -138,7 +138,7 @@ footer {
                 </a>
             </h3>
             <p>THERMODYNAMICS / 熱力学</p>
-            <p>Click to View →</p>
+            <p>解答、解説Click to View →</p>
         </div>
 
         <div class="card">
@@ -148,7 +148,7 @@ footer {
                 </a>
             </h3>
             <p>WAVES / 波動</p>
-            <p>Click to View →</p>
+            <p>解答、解説Click to View →</p>
         </div>
 
 
