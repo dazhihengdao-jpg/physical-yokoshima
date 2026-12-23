@@ -107,7 +107,7 @@ footer {
     </a>
   </h3>
   <p>MECHANICS / 力学</p>
-  <p>解答、解説 Click to View →</p>
+  <p>解答、解説 Click to View </p>
 </div>
 
     <div class="card">
