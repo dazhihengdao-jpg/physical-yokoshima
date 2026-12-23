@@ -110,11 +110,16 @@ footer {
   <p>Click to View →</p>
 </div>
 
-  <div class="card">
-    <h3>02. 直列回路と過渡現象</h3>
-    <p>ELECTROMAGNETISM / 電磁気</p>
-    <p>Coming Soon...</p>
-  </div>
+    <div class="card">
+      <h3>
+        <a href="https://docs.google.com/document/d/12ratJOU51r_ReYPkUfhV-QQYscv6cs8DwgDEt2F-bds/edit?usp=drivesdk">
+          02. 直列回路と過渡現象
+        </a>
+      </h3>
+      <p>ELECTROMAGNETISM / 電磁気</p>
+      <p>Click to View →</p>
+    </div>
+
 
   <div class="card">
     <h3>03. 弦の振動と気柱の共鳴</h3>
