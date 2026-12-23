@@ -116,7 +116,7 @@ footer {
         </a>
       </h3>
       <p>ELECTROMAGNETISM / 電磁気</p>
-      href="">解答、解説</a> ←Click to View </p>
+      <a href="https://docs.google.com/document/d/18GPQ_Nk08KFmdUJN-ro9qx62tECCbJF0i9va0xqzE7E/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
     </div>
 
 
