@@ -111,7 +111,7 @@ footer {
 
     <div class="card">
       <h3>
-        <a href="https://docs.google.com/document/d/12ratJOU51r_ReYPkUfhV-QQYscv6cs8DwgDEt2F-bds/edit?usp=drivesdk">
+<a href="https://docs.google.com/document/d/12ratJOU51r_ReYPkUfhV-QQYscv6cs8DwgDEt2F-bds/edit?usp=drivesdk">
           02. 直列回路と過渡現象
         </a>
       </h3>
@@ -122,32 +122,32 @@ footer {
 
      <div class="card">
       <h3>
-        <a href="https://docs.google.com/document/d/13gsx3JBrc7FRWf9WY_Vhx_4Wfk6Jmj23AQly8xppcGs/edit?usp=drivesdk">
+<a href="https://docs.google.com/document/d/13gsx3JBrc7FRWf9WY_Vhx_4Wfk6Jmj23AQly8xppcGs/edit?usp=drivesdk">
           03. 弦の振動と気柱の共鳴
         </a>
       </h3>
       <p>WAVES / 波動</p>
-      href="https://docs.google.com/document/d/1B4253FwMsuiyuZxF3KVBZzwUW-KCBUnKtkMfG_5cIpc/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+      <a href="https://docs.google.com/document/d/1B4253FwMsuiyuZxF3KVBZzwUW-KCBUnKtkMfG_5cIpc/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
     </div>
 
         <div class="card">
             <h3>
-                <a href="https://docs.google.com/document/d/159uGh29qXHuzzjdhPyjWUy2Yb0O0POfnBEHClV8veZo/edit?usp=drivesdk">
+<a href="https://docs.google.com/document/d/159uGh29qXHuzzjdhPyjWUy2Yb0O0POfnBEHClV8veZo/edit?usp=drivesdk">
                     04. 熱量
                 </a>
             </h3>
             <p>THERMODYNAMICS / 熱力学</p>
-            href="https://docs.google.com/document/d/1BRrenpebpB01t7rXC42mW8mbAGXMStEnBvqVqI1Xf1w/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+            <a href="https://docs.google.com/document/d/1BRrenpebpB01t7rXC42mW8mbAGXMStEnBvqVqI1Xf1w/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
         <div class="card">
-            <h3>
-                <a href="https://docs.google.com/document/d/16aBL3Y601gELsSC0AOKN37mdNbe2CNTDPe7hABSHgMM/edit?usp=drivesdk">
+            <h3> 
+<a href="https://docs.google.com/document/d/16aBL3Y601gELsSC0AOKN37mdNbe2CNTDPe7hABSHgMM/edit?usp=drivesdk">
                     05. ドップラーと速度
                 </a>
             </h3>
             <p>WAVES / 波動</p>
-            href="https://docs.google.com/document/d/1BnW7fUu4EFhGMnHOBsBhMcB5KNrXbM2KNVgBSEZXZLA/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+            <a href="https://docs.google.com/document/d/1BnW7fUu4EFhGMnHOBsBhMcB5KNrXbM2KNVgBSEZXZLA/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
 
