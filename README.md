@@ -1,2 +1,128 @@
 # physical-yokoshima
 physics question
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHYSICAL YOKOSHIMA</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f6f8;
+  color: #202b3a;
+  font-family: sans-serif;
+}
+
+header {
+  background: #14283f;
+  color: white;
+  padding: 65px 25px;
+}
+
+header small {
+  letter-spacing: 3px;
+  color: #9db5ce;
+}
+
+header h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin: 25px 0 12px;
+}
+
+header p {
+  color: #c6d2df;
+  line-height: 1.8;
+}
+
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+h2 {
+  font-size: 20px;
+  border-bottom: 1px solid #d8dfe7;
+  padding-bottom: 12px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  margin: 15px 0;
+  border: 1px solid #e0e5eb;
+  border-radius: 7px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card p {
+  color: #697789;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #8993a0;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <small>ORIGINAL PHYSICS PROBLEMS</small>
+  <h1>PHYSICAL<br>YOKOSHIMA</h1>
+  <p>物理を考え、物理を楽しむ。</p>
+</header>
+
+<main>
+
+  <h2>ABOUT</h2>
+  <p>
+    オリジナルの物理問題を制作・公開する
+    個人サイトです。
+  </p>
+
+  <h2>PROBLEMS</h2>
+
+  <div class="card">
+  <div class="card">
+  <h3>
+    <a href="https://docs.google.com/document/d/11Lq1VkreIcIXbeMycLwrwd2QMQxPEstwyKXYEWX475M/edit?usp=drivesdk" target="_blank">
+      01. ヨーヨーの運動
+    </a>
+  </h3>
+  <p>MECHANICS / 力学</p>
+  <p>Click to View →</p>
+</div>
+
+  <div class="card">
+    <h3>02. 直列回路と過渡現象</h3>
+    <p>ELECTROMAGNETISM / 電磁気</p>
+    <p>Coming Soon...</p>
+  </div>
+
+  <div class="card">
+    <h3>03. 弦の振動と気柱の共鳴</h3>
+    <p>WAVES / 波動</p>
+    <p>Coming Soon...</p>
+  </div>
+
+</main>
+
+<footer>
+  PHYSICAL YOKOSHIMA
