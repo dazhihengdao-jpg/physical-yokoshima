@@ -131,6 +131,26 @@ footer {
       <p>Click to View →</p>
     </div>
 
+        <div class="card">
+            <h3>
+                <a href="https://docs.google.com/document/d/159uGh29qXHuzzjdhPyjWUy2Yb0O0POfnBEHClV8veZo/edit?usp=drivesdk">
+                    04. 熱量
+                </a>
+            </h3>
+            <p>THERMODYNAMICS / 熱力学</p>
+            <p>Click to View →</p>
+        </div>
+
+        <div class="card">
+            <h3>
+                <a href="https://docs.google.com/document/d/16aBL3Y601gELsSC0AOKN37mdNbe2CNTDPe7hABSHgMM/edit?usp=drivesdk">
+                    05. ドップラーと速度
+                </a>
+            </h3>
+            <p>WAVES / 波動</p>
+            <p>Click to View →</p>
+        </div>
+
 
 </main>
 
