@@ -116,7 +116,7 @@ footer {
         </a>
       </h3>
       <p>ELECTROMAGNETISM / 電磁気</p>
-      <p>解答、解説Click to View →</p>
+      href="">解答、解説</a> ←Click to View </p>
     </div>
 
 
@@ -127,7 +127,7 @@ footer {
         </a>
       </h3>
       <p>WAVES / 波動</p>
-      <p>解答、解説Click to View →</p>
+      href="https://docs.google.com/document/d/1B4253FwMsuiyuZxF3KVBZzwUW-KCBUnKtkMfG_5cIpc/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
     </div>
 
         <div class="card">
@@ -137,7 +137,7 @@ footer {
                 </a>
             </h3>
             <p>THERMODYNAMICS / 熱力学</p>
-            <p>解答、解説Click to View →</p>
+            href="https://docs.google.com/document/d/1BRrenpebpB01t7rXC42mW8mbAGXMStEnBvqVqI1Xf1w/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
         <div class="card">
@@ -147,7 +147,7 @@ footer {
                 </a>
             </h3>
             <p>WAVES / 波動</p>
-            <p>解答、解説Click to View →</p>
+            href="https://docs.google.com/document/d/1BnW7fUu4EFhGMnHOBsBhMcB5KNrXbM2KNVgBSEZXZLA/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
 
