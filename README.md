@@ -121,7 +121,7 @@ footer {
         </a>
       </h3>
       <p>ELECTROMAGNETISM / 電磁気</p>
-      <a href="https://docs.google.com/document/d/18GPQ_Nk08KFmdUJN-ro9qx62tECCbJF0i9va0xqzE7E/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+      <p><a href="https://docs.google.com/document/d/18GPQ_Nk08KFmdUJN-ro9qx62tECCbJF0i9va0xqzE7E/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
     </div>
 
 
@@ -132,7 +132,7 @@ footer {
         </a>
       </h3>
       <p>WAVES / 波動</p>
-      <a href="https://docs.google.com/document/d/1B4253FwMsuiyuZxF3KVBZzwUW-KCBUnKtkMfG_5cIpc/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+      <p><a href="https://docs.google.com/document/d/1B4253FwMsuiyuZxF3KVBZzwUW-KCBUnKtkMfG_5cIpc/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
     </div>
 
         <div class="card">
@@ -142,7 +142,7 @@ footer {
                 </a>
             </h3>
             <p>THERMODYNAMICS / 熱力学</p>
-            <a href="https://docs.google.com/document/d/1BRrenpebpB01t7rXC42mW8mbAGXMStEnBvqVqI1Xf1w/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+            <p><a href="https://docs.google.com/document/d/1BRrenpebpB01t7rXC42mW8mbAGXMStEnBvqVqI1Xf1w/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
         <div class="card">
@@ -152,7 +152,7 @@ footer {
                 </a>
             </h3>
             <p>WAVES・MECHANICS / 波動・力学</p>
-            <a href="https://docs.google.com/document/d/1BnW7fUu4EFhGMnHOBsBhMcB5KNrXbM2KNVgBSEZXZLA/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
+            <p><a href="https://docs.google.com/document/d/1BnW7fUu4EFhGMnHOBsBhMcB5KNrXbM2KNVgBSEZXZLA/edit?usp=drivesdk">解答、解説</a> ←Click to View </p>
         </div>
 
 
