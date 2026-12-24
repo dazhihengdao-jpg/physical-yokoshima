@@ -79,6 +79,18 @@
   color: #64748b;
 }
 
+    .new-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 0.72em;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #e63946;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
   </style>
 </head>
 <body>
@@ -151,6 +163,32 @@
   <footer>
     PHYSICAL YOKOSHIMA
   </footer>
+
+  <script>
+  const cards = document.querySelectorAll('.card');
+  let maxNum = -1;
+  let latestHeading = null;
+
+  cards.forEach((card) => {
+    const h3 = card.querySelector('h3');
+    if (!h3) return;
+    const match = h3.textContent.trim().match(/^(\d+)\./);
+    if (!match) return;
+
+    const num = Number(match[1]);
+    if (num > maxNum) {
+      maxNum = num;
+      latestHeading = h3;
+    }
+  });
+
+  if (latestHeading) {
+    const badge = document.createElement('span');
+    badge.className = 'new-badge';
+    badge.textContent = 'New！';
+    latestHeading.appendChild(badge);
+  }
+</script>
 
 </body>
 </html>
